@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Aniket Deo — Software Developer</title>
+  <desc id="desc">Computer Engineering graduate focused on Java, full-stack development, and problem solving.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101827"/>
+      <stop offset="1" stop-color="#173b62"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="26" fill="url(#background)"/>
+  <circle cx="1030" cy="65" r="170" fill="#38bdf8" opacity=".08"/>
+  <circle cx="1110" cy="285" r="150" fill="#a78bfa" opacity=".10"/>
+  <path d="M0 270 C260 210 430 350 700 260 S1040 180 1200 230" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".45"/>
+  <text x="76" y="126" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="62" font-weight="700">Aniket Deo</text>
+  <rect x="78" y="151" width="86" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="78" y="205" fill="#dbeafe" font-family="Segoe UI, Arial, sans-serif" font-size="27">Software Development · Java · Full Stack</text>
+  <text x="78" y="250" fill="#9fb5ce" font-family="Segoe UI, Arial, sans-serif" font-size="19">Computer Engineering Graduate | Problem Solver</text>
+  <g transform="translate(935 115)" fill="none" stroke="#bfdbfe" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
+    <path d="M-42 -24 L-75 0 L-42 24"/>
+    <path d="M42 -24 L75 0 L42 24"/>
+    <path d="M17 -43 L-17 43"/>
+  </g>
+</svg>
