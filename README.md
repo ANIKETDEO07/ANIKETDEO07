@@ -1,112 +1,136 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Aniket Deo — Software Developer" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Aniket Deo — Software Developer" width="100%">
+</picture>
 
-[![GitHub](https://img.shields.io/badge/GitHub-ANIKETDEO07-181717?style=for-the-badge&logo=github)](https://github.com/ANIKETDEO07)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aniket%20Deo-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aniketdeo2004/)
+<a href="https://github.com/ANIKETDEO07"><img src="https://img.shields.io/badge/GitHub-ANIKETDEO07-161B22?style=for-the-badge&logo=github" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/aniketdeo2004/"><img src="https://img.shields.io/badge/LinkedIn-Aniket%20Deo-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
+<img src="https://img.shields.io/badge/FOCUS-Java%20%7C%20Full%20Stack-16A6A1?style=for-the-badge" alt="Focus">
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=16A6A1&center=true&vCenter=true&width=650&lines=Java+%26+Backend+Development;Full-Stack+Application+Building;Data+Structures+%26+Problem+Solving;Learning+by+Building" alt="Typing introduction">
 
 </div>
 
-## 👋 About Me
+<!--
+  PROFILE CONTROL PANEL
+  Visual panels live in /assets. The text below remains Markdown so it stays
+  readable on mobile, in screen readers, and when images do not load.
+-->
 
-I'm a **Computer Engineering graduate (SPPU, 2026)** interested in software development, problem-solving, and building useful applications. I enjoy learning how systems work and turning ideas into practical software.
+## 01 / NOW
 
-- 💻 Focused on **Java development and full-stack engineering**.
-- 🧩 Practising **Data Structures & Algorithms** and coding problems.
-- 🚀 Building and improving real-world application projects.
-- 🌱 Currently learning **C#/.NET and DevOps fundamentals**.
-- 🤝 Interested in collaborating on meaningful software projects.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
+  <img src="assets/now-light.svg" alt="Current focus: Java, DSA, full-stack development and learning .NET and DevOps" width="100%">
+</picture>
 
-## 🔭 What I'm Working On
+- **Building:** practical full-stack applications with clear user workflows and backend logic.
+- **Practising:** Java, object-oriented programming, data structures and algorithms.
+- **Exploring:** C#/.NET, Linux, Docker and DevOps fundamentals.
+- **Looking for:** software development opportunities focused on Java, backend or full-stack engineering.
 
-- Strengthening Java, OOP, collections, and backend development.
-- Improving my problem-solving approach through regular DSA practice.
-- Learning .NET and DevOps concepts alongside application development.
+## 02 / WORK
 
-## 🚀 Featured Projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
+  <img src="assets/work-light.svg" alt="Selected software projects" width="100%">
+</picture>
 
 ### Smart Complaint Management System
 
-A full-stack complaint management application with AI-assisted sentiment analysis, urgency assessment, prioritization, and escalation.
+A full-stack complaint management platform with AI-assisted sentiment analysis, urgency assessment, prioritization and escalation.
 
-- Role-based workflows for **Users, Admins, and Super Admins**.
-- Complaint submission, tracking, and management.
-- AI-assisted sentiment and urgency analysis to support prioritization.
-- Escalation workflows, dashboard, and report exports.
+- User, Admin and Super Admin workflows.
+- Complaint submission, tracking, dashboards and report exports.
+- Anonymous-but-verified reporting, with identity visibility restricted to the Super Admin.
+- AI support for sentiment and urgency analysis; department selection remains with the user.
 
-**Tech:** React, TypeScript, Vite, Node.js, Express.js, MongoDB, Gemini API.
+**Stack:** React, TypeScript, Vite, Node.js, Express, MongoDB and Gemini API.
 
-[View CMS repository →](https://github.com/ANIKETDEO07/CMS)
+[Open CMS repository →](https://github.com/ANIKETDEO07/CMS)
 
 ### AI Meme Poster Creator
 
-An AI and cloud-focused project developed during the **IBM SkillsBuild × AICTE virtual internship**.
+An AI and cloud-focused project developed during the IBM SkillsBuild × AICTE virtual internship.
 
-**Tech:** Python and AI/Cloud technologies.
-
-[View project →](https://github.com/ANIKETDEO07/AICTE_AI_CLOUD_AI-Meme-Poster-Creator)
+[Open project →](https://github.com/ANIKETDEO07/AICTE_AI_CLOUD_AI-Meme-Poster-Creator)
 
 ### FlyRank Internship Project
 
-A project repository from my internship experience. Please see the repository for its implementation and project-specific details.
+A project repository from an internship experience. The repository contains the implementation details.
 
-[View project →](https://github.com/ANIKETDEO07/flyrank_internship_project)
+[Open project →](https://github.com/ANIKETDEO07/flyrank_internship_project)
 
-### DSA & Coding Practice
+### DSA practice
 
-A collection of coding practice submissions to strengthen problem-solving and data structures knowledge.
+Java coding submissions and problem-solving practice.
 
 [NeetCode submissions →](https://github.com/ANIKETDEO07/neetcode-submissions)
 
-## 🧰 Technologies & Tools
+<details>
+<summary><strong>More repositories & experiments</strong></summary>
 
-**Languages**
+- [Projects](https://github.com/ANIKETDEO07/projects) — experiments and application work.
+- [Express Login UI](https://github.com/ANIKETDEO07/express-login-ui) — a forked repository; included as a reference, not presented as original work.
+- [Self Study](https://github.com/ANIKETDEO07/Self-_Study) — learning notes and practice.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+</details>
 
-**Frontend**
+## 03 / STACK
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Technology stack grouped by language, frontend, backend, data and tools" width="100%">
+</picture>
 
-**Backend & Data**
+| Area | Technologies |
+|---|---|
+| Languages | Java, C++, JavaScript, TypeScript, Python, SQL |
+| Frontend | React, HTML, CSS, Tailwind CSS |
+| Backend | Node.js, Express |
+| Data | MongoDB, MySQL, Redis |
+| Tools & platforms | Git, GitHub, Docker, Linux, AWS fundamentals |
+| Currently learning | C# / .NET, DevOps fundamentals |
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+<sub>Skills represent a mix of hands-on project use and active learning; they do not imply equal proficiency in every technology.</sub>
 
-**Tools & Platforms**
+## 04 / TRACK RECORD
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+- **Education** — B.E. Computer Engineering, Savitribai Phule Pune University (SPPU), 2026.
+- **Academic recognition** — College topper.
+- **Problem solving** — GeeksforGeeks Institute Leaderboard Rank 7; 100+ problems solved.
+- **Leadership** — General Secretary and student coordinator for college activities.
+- **Internship** — IBM SkillsBuild × AICTE virtual internship, AI & Cloud, September–October 2025.
 
-<sub>Some technologies reflect current learning or project exposure; badges do not imply equal proficiency in every tool.</sub>
+<details>
+<summary><strong>Credentials & learning</strong></summary>
 
-## 📈 GitHub Snapshot
+- IBM SkillsBuild × AICTE virtual internship experience in AI and Cloud.
+- Continued hands-on learning across Java, full-stack development, DSA, .NET and DevOps fundamentals.
+
+</details>
+
+## 05 / TELEMETRY
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg">
+  <img src="assets/telemetry-light.svg" alt="GitHub activity and repository language overview" width="100%">
+</picture>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ANIKETDEO07&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub profile statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ANIKETDEO07&layout=compact&hide_border=true&langs_count=8" alt="Most used languages">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ANIKETDEO07&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ANIKETDEO07&layout=compact&hide_border=true&langs_count=8&theme=transparent" alt="Most used languages">
 
-<img width="70%" src="https://streak-stats.demolab.com?user=ANIKETDEO07&hide_border=true" alt="GitHub contribution streak">
+<img width="78%" src="https://streak-stats.demolab.com?user=ANIKETDEO07&hide_border=true&theme=transparent" alt="GitHub contribution streak">
 
 </div>
 
-### Languages in my public repositories
+### Public repository language breakdown
 
 <!--START_SECTION:languages-->
 | Language | Share of bytes |
@@ -121,25 +145,21 @@ A collection of coding practice submissions to strengthen problem-solving and da
 <sub>Based on 5 public, non-fork repositories.</sub>
 <!--END_SECTION:languages-->
 
-<sub>Repository language statistics are based on GitHub's language byte counts. They describe code present in public repositories, not personal proficiency.</sub>
+<sub>Repository language statistics describe code present in public repositories, not personal proficiency.</sub>
 
 _Last refreshed: <!--PROFILE_LAST_UPDATED-->2026-12-09 16:42 UTC<!--/PROFILE_LAST_UPDATED-->._
 
-## 🏆 Highlights
+## 06 / CONNECT
 
-- Computer Engineering graduate from **SPPU (2026)**.
-- **College topper** in Computer Engineering.
-- **GeeksforGeeks Institute Leaderboard Rank 7**; 100+ problems solved.
-- **IBM SkillsBuild × AICTE virtual internship** in AI and Cloud (September–October 2025).
-- Served as **General Secretary and student coordinator** for college activities.
-
-## 🤝 Let's Connect
-
-- [LinkedIn — Aniket Deo](https://www.linkedin.com/in/aniketdeo2004/)
-- [GitHub — ANIKETDEO07](https://github.com/ANIKETDEO07)
-
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" alt="Connect with Aniket Deo" width="100%">
+</picture>
 
 <div align="center">
+
+[LinkedIn](https://www.linkedin.com/in/aniketdeo2004/) · [GitHub](https://github.com/ANIKETDEO07)
+
 <sub>Learning consistently · Building thoughtfully · Improving with every project</sub>
+
 </div>
