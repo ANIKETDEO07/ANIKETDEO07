@@ -1,32 +1,22 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Aniket Deo — Software Developer" width="100%">
-</picture>
+![Aniket Deo — Software Developer](assets/banner-dark.svg)
 
-<a href="https://github.com/ANIKETDEO07"><img src="https://img.shields.io/badge/GitHub-ANIKETDEO07-161B22?style=for-the-badge&logo=github" alt="GitHub"></a>
-<a href="https://www.linkedin.com/in/aniketdeo2004/"><img src="https://img.shields.io/badge/LinkedIn-Aniket%20Deo-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
-<img src="https://img.shields.io/badge/FOCUS-Java%20%7C%20Full%20Stack-16A6A1?style=for-the-badge" alt="Focus">
+[GitHub: ANIKETDEO07](https://github.com/ANIKETDEO07) · [LinkedIn: Aniket Deo](https://www.linkedin.com/in/aniketdeo2004/)
 
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=16A6A1&center=true&vCenter=true&width=650&lines=Java+%26+Backend+Development;Full-Stack+Application+Building;Data+Structures+%26+Problem+Solving;Learning+by+Building" alt="Typing introduction">
+**JAVA · BACKEND · FULL-STACK DEVELOPMENT**
 
 </div>
 
 <!--
   PROFILE CONTROL PANEL
-  Visual panels live in /assets. The text below remains Markdown so it stays
-  readable on mobile, in screen readers, and when images do not load.
+  Visual panels are stored in /assets and loaded from this repository.
+  Markdown image links are used for reliable GitHub rendering.
 -->
 
 ## 01 / NOW
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
-  <img src="assets/now-light.svg" alt="Current focus: Java, DSA, full-stack development and learning .NET and DevOps" width="100%">
-</picture>
+![Current focus: Java, DSA, full-stack development and learning .NET and DevOps](assets/now-dark.svg)
 
 - **Building:** practical full-stack applications with clear user workflows and backend logic.
 - **Practising:** Java, object-oriented programming, data structures and algorithms.
@@ -35,10 +25,7 @@
 
 ## 02 / WORK
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
-  <img src="assets/work-light.svg" alt="Selected software projects" width="100%">
-</picture>
+![Selected software projects](assets/work-dark.svg)
 
 ### Smart Complaint Management System
 
@@ -82,10 +69,7 @@ Java coding submissions and problem-solving practice.
 
 ## 03 / STACK
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" alt="Technology stack grouped by language, frontend, backend, data and tools" width="100%">
-</picture>
+![Technology stack grouped by language, frontend, backend, data and tools](assets/stack-dark.svg)
 
 | Area | Technologies |
 |---|---|
@@ -116,19 +100,9 @@ Java coding submissions and problem-solving practice.
 
 ## 05 / TELEMETRY
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg">
-  <img src="assets/telemetry-light.svg" alt="GitHub activity and repository language overview" width="100%">
-</picture>
+![Development activity overview](assets/telemetry-dark.svg)
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ANIKETDEO07&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ANIKETDEO07&layout=compact&hide_border=true&langs_count=8&theme=transparent" alt="Most used languages">
-
-<img width="78%" src="https://streak-stats.demolab.com?user=ANIKETDEO07&hide_border=true&theme=transparent" alt="GitHub contribution streak">
-
-</div>
+The panel above is a locally stored profile graphic. Live third-party stats widgets have intentionally been removed so the profile does not depend on external image services or their availability.
 
 ### Public repository language breakdown
 
@@ -151,10 +125,7 @@ _Last refreshed: <!--PROFILE_LAST_UPDATED-->2026-12-09 16:42 UTC<!--/PROFILE_LAS
 
 ## 06 / CONNECT
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" alt="Connect with Aniket Deo" width="100%">
-</picture>
+![Connect with Aniket Deo](assets/footer-dark.svg)
 
 <div align="center">
 
