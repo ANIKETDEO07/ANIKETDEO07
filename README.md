@@ -109,11 +109,11 @@ The panel above is a locally stored profile graphic. Live third-party stats widg
 <!--START_SECTION:languages-->
 | Language | Share of bytes |
 |---|---:|
-| TypeScript | `███████████` 53.7% |
-| JavaScript | `███████` 37.3% |
+| TypeScript | `███████████` 53.5% |
+| JavaScript | `███████` 37.2% |
 | Python | `█` 6.1% |
 | CSS | `█` 1.3% |
-| Java | `█` 0.9% |
+| Java | `█` 1.3% |
 | HTML | `█` 0.6% |
 
 <sub>Based on 5 public, non-fork repositories.</sub>
@@ -121,7 +121,7 @@ The panel above is a locally stored profile graphic. Live third-party stats widg
 
 <sub>Repository language statistics describe code present in public repositories, not personal proficiency.</sub>
 
-_Last refreshed: <!--PROFILE_LAST_UPDATED-->2026-12-14 13:06 UTC<!--/PROFILE_LAST_UPDATED-->._
+_Last refreshed: <!--PROFILE_LAST_UPDATED-->2026-12-21 04:40 UTC<!--/PROFILE_LAST_UPDATED-->._
 
 ## 06 / CONNECT
 
